@@ -300,7 +300,7 @@
 
         window.handleImportFile = function(event) {
             const file = event.target.files[0];
-            event.target.value = ''; 
+            event.target.value = '';
             if (!file) return;
 
             const reader = new FileReader();
@@ -509,6 +509,18 @@
                     <button onclick="triggerImport()" class="bg-slate-100 text-slate-600 hover:bg-slate-200 px-3.5 py-1.5 rounded-lg text-sm font-medium transition">📥 Importar Backup</button>
                     <input type="file" id="import-file-input" accept=".json,application/json" class="hidden" onchange="handleImportFile(event)">
                 </div>
+            </div>
+
+            <!-- Nota discreta de ciclo de cobros -->
+            <div class="bg-slate-50 px-4 py-3 rounded-xl border border-slate-200 text-xs text-slate-600 leading-relaxed space-y-1">
+                <div class="font-medium text-slate-700">Ciclo de cobros (a mí me cobran el mes anterior al inicio del bloque)</div>
+                <p>
+                    El primer cobro fue el <span class="font-mono text-slate-700">29/08/26</span> y a ellos les creé el bloque <span class="font-mono text-slate-700">SEP-OCT-NOV</span>.
+                    Al cobrarme el <span class="font-mono text-slate-700">29/11/26</span>, toca crear/activar el bloque <span class="font-mono text-slate-700">DIC-ENE-FEB</span>.
+                </p>
+                <p>
+                    Cuando me cobran el día <span class="font-mono text-slate-700">29</span>, abro ese trimestre y voy marcando sus pagos conforme me transfieren.
+                </p>
             </div>
 
             <!-- DIRECTORIO MAESTRO DE PROYECTOS -->
